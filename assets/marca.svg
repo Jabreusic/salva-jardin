@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 184" role="img" aria-label="Monograma Salva Jardín">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#345941"/><stop offset="1" stop-color="#1d3828"/></linearGradient></defs>
+<rect x="8" y="8" width="168" height="168" rx="42" fill="url(#g)"/>
+<g transform="translate(0 -8)"><path d="M112 55c-12-13-42-12-48 7-5 16 15 25 28 30 17 6 20 18 11 29-14 17-44 10-55-3" fill="none" stroke="#e6ead1" stroke-width="8" stroke-linecap="round"/>
+<path d="M127 76v53c0 19-13 28-29 28-9 0-16-4-22-10" fill="none" stroke="#c4d78c" stroke-width="8" stroke-linecap="round"/>
+<path d="M126 76c-9-19-3-34 21-43-1 22-12 34-21 43Z" fill="#c4d78c"/>
+<path d="M126 76c-18-4-28-14-29-31 19 2 31 15 29 31Z" fill="#a7c476"/>
+<path d="M49 157h101" stroke="#91ad81" stroke-width="2" stroke-linecap="round"/></g>
+</svg>
